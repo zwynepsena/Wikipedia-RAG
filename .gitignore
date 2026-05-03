@@ -1,0 +1,15 @@
+# Environments
+venv/
+env/
+.env
+
+# ChromaDB and data
+db/
+data/
+
+# Cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
