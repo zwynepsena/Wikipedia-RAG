@@ -2,9 +2,6 @@
 
 A fully local Retrieval-Augmented Generation (RAG) system that answers questions about famous people and places using Wikipedia data, a local embedding model, ChromaDB, and a local LLM via Ollama.
 
-## Demo Video
-
-🎥 [Watch the demo on Youtube](https://youtu.be/vnc1B5HU_LU)
 
 ---
 
